@@ -50,7 +50,7 @@ Este é um projeto desenvolvido para praticar e aplicar os conceitos de criaçã
 
 ### 1. Clonar o repositório
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/DevOliveir4/API-REST.git
 cd "API REST"
 ```
 
